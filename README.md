@@ -1,212 +1,267 @@
-# ✦ Rasanjali Herath
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=RASANJALI%20HERATH&fontSize=48&fontColor=ffffff&stroke=8B5CF6&strokeWidth=2&animation=fadeIn&color=0:080B18,50:17123A,100:082F49&desc=SOFTWARE%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=70" width="100%" />
+# Hi 👋, I'm Rasanjali Herath
+
+### 👩‍💻 Full-Stack Web Developer | Software Engineer | BICT (Hons) Graduate
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&repeat=true&width=700&height=55&lines=Java+Developer;Spring+Boot+Developer;PHP+Developer;Angular+Developer;React.js+Developer;Full-Stack+Web+Developer;Building+Real-World+Web+Applications" alt="Typing Animation" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Crafting+Modern+Digital+Experiences;Building+Scalable+Web+Applications;React+%7C+Java+%7C+Spring+Boot;Turning+Ideas+Into+Working+Solutions" />
+<img src="https://komarev.com/ghpvc/?username=rasanjaliherath&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+
+<img src="https://img.shields.io/github/followers/rasanjaliherath?style=for-the-badge&color=36BCF7&label=Followers" alt="GitHub Followers" />
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=black)](https://rasanjaliherath.github.io/)
-[![GitHub](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RasanjaliHerath)
-[![Medium](https://img.shields.io/badge/MEDIUM-FFFFFF?style=for-the-badge&logo=medium&logoColor=black)](https://medium.com/@rasanjaliherath)
-[![Email](https://img.shields.io/badge/CONTACT-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krherath.dev@gmail.com)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=RasanjaliHerath&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
+**🇱🇰 Sri Lanka | 💻 Passionate About Software Development**
 
 </div>
 
 ---
 
-## ◈ 01 / ABOUT ME
+## 👩‍💻 About Me
 
-<img align="right" width="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RasanjaliHerath&layout=donut&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C4B5FD" />
+I'm **Rasanjali Herath**, a passionate **Full-Stack Web Developer** and **Bachelor of Information and Communication Technology (Honours) graduate** from the **University of Jaffna, Sri Lanka**.
 
-Hello! I'm **Rasanjali Herath**, a Software Engineer and Full-Stack Developer from Sri Lanka.
+I enjoy designing and developing modern, responsive, and user-friendly web applications. My experience includes frontend development, backend API development, database integration, and software testing.
 
-I am a **Bachelor of Information and Communication Technology (Honours) graduate from the University of Jaffna**.
+I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, JavaScript, and MySQL**, and I'm continuously expanding my knowledge of software engineering.
 
-I enjoy transforming ideas into functional, responsive and user-friendly digital products. My interests include full-stack development, backend engineering, database-driven applications and modern UI development.
-
-- 🎓 BICT (Hons) — University of Jaffna
-- 💻 Software Engineering Intern — IDET
-- 🌐 Interested in Full-Stack & Backend Development
-- 🚀 Currently developing modern web applications
-- 🤝 Open to software engineering opportunities and collaborations
-
-<br clear="right"/>
+- 🎓 **Degree:** BICT (Hons) — University of Jaffna
+- 💼 **Experience:** Former Software Engineer Intern at IDET
+- 🚀 **Specialization:** Full-Stack Web Application Development
+- ☕ **Backend:** Java, Spring Boot, PHP, RESTful APIs
+- 🎨 **Frontend:** React.js, Angular, JavaScript, HTML, CSS
+- 🗄️ **Databases:** MySQL, PostgreSQL, MongoDB
+- 🌱 **Currently Learning:** Advanced Backend Development, Software Architecture & Modern Web Technologies
+- 🤝 **Open To:** Software Engineering Opportunities & Collaborations
+- 📍 **Location:** Sri Lanka
+- 📧 **Email:** [krherath.dev@gmail.com](mailto:krherath.dev@gmail.com)
+- 🌐 **Portfolio:** [rasanjaliherath.github.io](https://rasanjaliherath.github.io/)
 
 ---
 
-## ◈ 02 / TECHNICAL ARSENAL
+## 🛠️ My Technical Skills
+
+### 💻 Programming Languages
 
 <div align="center">
 
-**PROGRAMMING LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=java,php,js,ts,python&theme=dark" />
-
-**FRONTEND DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind,vite&theme=dark" />
-
-**BACKEND & DATABASES**
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,mysql,postgres,mongodb&theme=dark" />
-
-**DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,php,js,ts,python,c,cpp,cs&theme=dark" alt="Programming Languages"/>
 
 </div>
 
-<br/>
-
-| Area | Technologies |
-|:---|:---|
-| Frontend | React.js, Angular, JavaScript, TypeScript |
-| Backend | Java, Spring Boot, PHP, Node.js |
-| Databases | MySQL, PostgreSQL, MongoDB |
-| UI & Styling | HTML5, CSS3, Tailwind CSS |
-| API & Testing | REST APIs, Postman, Manual Testing |
-| Tools | Git, GitHub, VS Code, IntelliJ IDEA |
-
----
-
-## ◈ 03 / FEATURED PROJECTS
-
-A selection of projects that reflect my development journey.
-
-### ✦ VIVIDA — Art & Craft Supplies
-
-**Modern E-Commerce Platform**
-
-A modern online shopping experience for art and craft supplies, with product discovery, category filtering, wishlist, cart and customer account functionality.
-
-`React` `Vite` `Spring Boot` `MySQL` `Three.js`
-
-### ✦ FixKart — Best Parts. Best Repairs.
-
-**E-Commerce & Repair Booking Platform**
-
-A web application combining phone accessories shopping with online repair booking, customer accounts, order tracking, inventory management and administration.
-
-`React` `Spring Boot` `MySQL` `REST API`
-
-### ✦ MotorShow
-
-**Automotive Web Experience**
-
-An interactive automotive website featuring modern UI components, visual effects and responsive layouts.
-
-`React` `Three.js` `Modern UI`
-
-### ✦ AI Email Reply Generator
-
-**AI-Powered Productivity Application**
-
-An application designed to generate contextual email replies and simplify everyday communication.
-
-`AI Integration` `Web Development`
-
-### ✦ IoT-Based Vehicular Accident Detection
-
-**Academic Research Project**
-
-An IoT-integrated accident detection concept exploring real-time vehicle location tracking and emergency response support.
-
-`IoT` `Embedded Systems` `Real-Time Tracking`
-
-### ✦ Student Exam Registration System
-
-**Database-Driven Web Application**
-
-A system designed to manage student examination registration information and validation processes.
-
-`Web Development` `Database Design`
+### 🎨 Frontend Development
 
 <div align="center">
 
-[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=black)](https://github.com/RasanjaliHerath?tab=repositories)
+<img src="https://skillicons.dev/icons?i=react,angular,nextjs,vue,html,css,bootstrap,tailwind&theme=dark" alt="Frontend Development"/>
+
+</div>
+
+### ⚙️ Backend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=spring,java,php,nodejs,express,dotnet&theme=dark" alt="Backend Development"/>
+
+</div>
+
+### 🗄️ Databases
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
+
+</div>
+
+### 🔧 Development Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,arduino&theme=dark" alt="Development Tools"/>
+
+</div>
+
+### 📌 Additional Technical Knowledge
+
+<div align="center">
+
+![REST API](https://img.shields.io/badge/RESTful_APIs-005571?style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square)
+![Responsive Design](https://img.shields.io/badge/Responsive_Web_Design-1572B6?style=flat-square)
+![Software Testing](https://img.shields.io/badge/Software_Testing-4CAF50?style=flat-square)
+![Database Design](https://img.shields.io/badge/Database_Design-4479A1?style=flat-square)
+![Debugging](https://img.shields.io/badge/Debugging-FF9800?style=flat-square)
+![Git](https://img.shields.io/badge/Version_Control-F05032?style=flat-square)
 
 </div>
 
 ---
 
-## ◈ 04 / GITHUB ANALYTICS
+## 🚀 Featured Projects
+
+### 🛒 FixKart — E-Commerce & Mobile Repair Booking Platform
+
+**Full-Stack Web Application | React.js + Spring Boot + MySQL**
+
+A modern e-commerce platform designed for purchasing mobile accessories and managing mobile phone repair bookings.
+
+**Key Features:**
+
+- Product browsing, searching, filtering and sorting
+- Shopping cart and wishlist
+- Customer registration and authentication
+- Online checkout and order management
+- Repair booking system
+- Order tracking and status history
+- Promotions and special offers
+- Admin dashboard and inventory management
+- Customer management
+- Contact message management
+- Responsive UI with customizable themes
+
+**Technologies:** `React.js` `Java` `Spring Boot` `MySQL` `REST APIs` `CSS`
+
+---
+
+### 🤖 AI Email Reply Generator
+
+An AI-powered web application designed to help users generate contextual email replies efficiently.
+
+**Key Areas:**
+- AI integration
+- Web application development
+- User-friendly interface
+- Productivity automation
+
+---
+
+### 🚗 IoT-Integrated Vehicular Accident Detection System
+
+**IoT-Based Accident Detection with Real-Time Tracking**
+
+An IoT-integrated solution designed to detect vehicle accidents and support emergency response using real-time location tracking.
+
+**Key Areas:**
+- Internet of Things (IoT)
+- Accident detection
+- Real-time location tracking
+- Embedded systems
+- Emergency response support
+
+---
+
+### 🎓 Student Exam Registration System
+
+A web-based application designed to manage student examination registration and related academic information.
+
+**Key Areas:**
+- Web application development
+- Database integration
+- Student information management
+- Form handling and validation
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RasanjaliHerath&show_icons=true&hide_border=true&bg_color=080B18&title_color=38BDF8&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=rasanjaliherath&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=RasanjaliHerath&hide_border=true&background=080B18&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasanjaliherath&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RasanjaliHerath&layout=compact&hide_border=true&bg_color=080B18&title_color=38BDF8&text_color=CBD5E1" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RasanjaliHerath&bg_color=080B18&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img src="https://streak-stats.demolab.com?user=rasanjaliherath&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## ◈ 05 / CONTRIBUTION JOURNEY
+## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RasanjaliHerath/RasanjaliHerath/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
-
-*Every contribution is another step forward.*
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rasanjaliherath&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
 
 </div>
 
 ---
 
-## ◈ 06 / CURRENT FOCUS
+## 🎯 What I'm Currently Focusing On
+
+- ☕ Building RESTful APIs with **Java & Spring Boot**
+- 🐘 Developing dynamic web applications with **PHP**
+- 🅰️ Creating scalable frontend applications with **Angular**
+- ⚛️ Building responsive interfaces with **React.js**
+- 🗄️ Improving database design and SQL knowledge
+- 🔐 Learning secure authentication and backend development
+- 🧩 Strengthening problem-solving and software architecture skills
+- 🚀 Developing practical full-stack projects
+
+---
+
+## 💼 Professional Interests
 
 ```text
-╭──────────────────────────────────────────────╮
-│              WHAT I'M EXPLORING              │
-├──────────────────────────────────────────────┤
-│                                              │
-│  ▸ Full-Stack Application Development        │
-│  ▸ Spring Boot & REST API Engineering        │
-│  ▸ React & Modern Frontend Architecture      │
-│  ▸ Database Design & Management               │
-│  ▸ Software Testing & API Integration         │
-│                                              │
-╰──────────────────────────────────────────────╯
+Software Engineering
+    |
+    +-- Java Development
+    |     +-- Spring Boot
+    |     +-- RESTful APIs
+    |
+    +-- PHP Development
+    |     +-- Backend Web Development
+    |     +-- Database Integration
+    |
+    +-- Frontend Development
+    |     +-- React.js
+    |     +-- Angular
+    |     +-- JavaScript / TypeScript
+    |
+    +-- Full-Stack Development
+          +-- Frontend + Backend
+          +-- Database Management
+          +-- API Integration
+          +-- Software Testing
 ```
 
 ---
 
-## ◈ 07 / LET'S CONNECT
+## 🤝 Connect With Me
 
 <div align="center">
 
-### Have an idea? Let's build something meaningful.
+<a href="mailto:krherath.dev@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 
-I'm always interested in connecting with developers, exploring opportunities and collaborating on innovative software projects.
+<a href="https://github.com/rasanjaliherath">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<br/>
+<a href="https://rasanjaliherath.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RasanjaliHerath)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=black)](https://rasanjaliherath.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krherath.dev@gmail.com)
+<a href="https://medium.com/@rasanjaliherath">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+</a>
 
-<br/><br/>
+</div>
 
-**BUILD • LEARN • CREATE • INNOVATE**
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:080B18,50:312E81,100:0891B2" width="100%" />
+<div align="center">
+
+### 💡 "Turning Ideas Into Meaningful Digital Solutions"
+
+**Thanks for visiting my GitHub profile! ❤️**
+
+⭐ Explore my repositories and feel free to connect.
 
 </div>
