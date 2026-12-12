@@ -127,17 +127,7 @@ A modern e-commerce platform designed for purchasing mobile accessories and mana
 
 ---
 
-### 🤖 AI Email Reply Generator
 
-An AI-powered web application designed to help users generate contextual email replies efficiently.
-
-**Key Areas:**
-- AI integration
-- Web application development
-- User-friendly interface
-- Productivity automation
-
----
 
 ### 🚗 IoT-Integrated Vehicular Accident Detection System
 
