@@ -101,29 +101,7 @@ I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, 
 
 ---
 
-## 🚀 Featured Projects
 
-### 🛒 FixKart — E-Commerce & Mobile Repair Booking Platform
-
-**Full-Stack Web Application | React.js + Spring Boot + MySQL**
-
-A modern e-commerce platform designed for purchasing mobile accessories and managing mobile phone repair bookings.
-
-**Key Features:**
-
-- Product browsing, searching, filtering and sorting
-- Shopping cart and wishlist
-- Customer registration and authentication
-- Online checkout and order management
-- Repair booking system
-- Order tracking and status history
-- Promotions and special offers
-- Admin dashboard and inventory management
-- Customer management
-- Contact message management
-- Responsive UI with customizable themes
-
-**Technologies:** `React.js` `Java` `Spring Boot` `MySQL` `REST APIs` `CSS`
 
 ---
 
