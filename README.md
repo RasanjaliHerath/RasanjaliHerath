@@ -31,7 +31,6 @@ I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, 
 
 - 🎓 **Degree:** BICT (Hons) — University of Jaffna
 - 💼 **Experience:** Former Software Engineer Intern at IDET
-- 🚀 **Specialization:** Full-Stack Web Application Development
 - ☕ **Backend:** Java, Spring Boot, PHP, RESTful APIs
 - 🎨 **Frontend:** React.js, Angular, JavaScript, HTML, CSS
 - 🗄️ **Databases:** MySQL, PostgreSQL, MongoDB
