@@ -100,39 +100,6 @@ I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, 
 
 ---
 
-
-
----
-
-
-
-### 🚗 IoT-Integrated Vehicular Accident Detection System
-
-**IoT-Based Accident Detection with Real-Time Tracking**
-
-An IoT-integrated solution designed to detect vehicle accidents and support emergency response using real-time location tracking.
-
-**Key Areas:**
-- Internet of Things (IoT)
-- Accident detection
-- Real-time location tracking
-- Embedded systems
-- Emergency response support
-
----
-
-### 🎓 Student Exam Registration System
-
-A web-based application designed to manage student examination registration and related academic information.
-
-**Key Areas:**
-- Web application development
-- Database integration
-- Student information management
-- Form handling and validation
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
