@@ -126,18 +126,7 @@ I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, 
 
 ---
 
-## 🎯 What I'm Currently Focusing On
 
-- ☕ Building RESTful APIs with **Java & Spring Boot**
-- 🐘 Developing dynamic web applications with **PHP**
-- 🅰️ Creating scalable frontend applications with **Angular**
-- ⚛️ Building responsive interfaces with **React.js**
-- 🗄️ Improving database design and SQL knowledge
-- 🔐 Learning secure authentication and backend development
-- 🧩 Strengthening problem-solving and software architecture skills
-- 🚀 Developing practical full-stack projects
-
----
 
 ## 💼 Professional Interests
 
