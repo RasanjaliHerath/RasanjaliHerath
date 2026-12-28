@@ -34,8 +34,6 @@ I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, 
 - ☕ **Backend:** Java, Spring Boot, PHP, RESTful APIs
 - 🎨 **Frontend:** React.js, Angular, JavaScript, HTML, CSS
 - 🗄️ **Databases:** MySQL, PostgreSQL, MongoDB
-- 🌱 **Currently Learning:** Advanced Backend Development, Software Architecture & Modern Web Technologies
-- 🤝 **Open To:** Software Engineering Opportunities & Collaborations
 - 📍 **Location:** Sri Lanka
 - 📧 **Email:** [krherath.dev@gmail.com](mailto:krherath.dev@gmail.com)
 - 🌐 **Portfolio:** [rasanjaliherath.github.io](https://rasanjaliherath.github.io/)
