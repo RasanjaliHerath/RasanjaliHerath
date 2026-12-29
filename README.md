@@ -1,188 +1,231 @@
+# 👋 Hi, I'm Rasanjali Herath
 
-<div align="center">
+\<div align="center">
 
-# Hi 👋, I'm Rasanjali Herath
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:36BCF7&height=230&section=header&text=RASANJALI%20HERATH&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:36BCF7\&height=230\&section=header\&text=RASANJALI%20HERATH\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer\&descAlignY=58\&descSize=17\&animation=fadeIn)" width="100%"/>
 
-### 👩‍💻 Full-Stack Web Developer | Software Engineer | BICT (Hons) Graduate
+### 💻 Full-Stack Web Developer | Software Engineer | BICT (Hons) Graduate
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&repeat=true&width=700&height=55&lines=Java+Developer;Spring+Boot+Developer;PHP+Developer;Angular+Developer;React.js+Developer;Full-Stack+Web+Developer;Building+Real-World+Web+Applications" alt="Typing Animation" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&repeat=true&width=750&height=55&lines=Java+%7C+Spring+Boot+Developer;PHP+Backend+Developer;React.js+Frontend+Developer;Angular+Developer;Full-Stack+Web+Application+Developer;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=2500\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&repeat=true\&width=750\&height=55\&lines=Java+%7C+Spring+Boot+Developer;PHP+Backend+Developer;React.js+Frontend+Developer;Angular+Developer;Full-Stack+Web+Application+Developer;Turning+Ideas+Into+Digital+Solutions)" />
 
-<br/>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=rasanjaliherath&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+\<a href="[https://github.com/rasanjaliherath](https://github.com/rasanjaliherath)"> \<img src="[https://komarev.com/ghpvc/?username=rasanjaliherath&label=PROFILE+VIEWS&color=36BCF7&style=for-the-badge](https://komarev.com/ghpvc/?username=rasanjaliherath\&label=PROFILE+VIEWS\&color=36BCF7\&style=for-the-badge)" /> \</a> \<a href="[https://github.com/rasanjaliherath?tab=followers](https://github.com/rasanjaliherath?tab=followers)"> \<img src="[https://img.shields.io/github/followers/rasanjaliherath?label=FOLLOWERS&style=for-the-badge&color=243B55](https://img.shields.io/github/followers/rasanjaliherath?label=FOLLOWERS\&style=for-the-badge\&color=243B55)" /> \</a>
 
-<img src="https://img.shields.io/github/followers/rasanjaliherath?style=for-the-badge&color=36BCF7&label=Followers" alt="GitHub Followers" />
+\<br/>\<br/>
 
-<br/><br/>
+🌍 **Sri Lanka**   |   🎓 **University of Jaffna**   |   💡 **Creative Problem Solver**
 
-**🇱🇰 Sri Lanka | 💻 Passionate About Software Development**
-
-</div>
-
----
-
-## 👩‍💻 About Me
-
-I'm **Rasanjali Herath**, a passionate **Full-Stack Web Developer** and **Bachelor of Information and Communication Technology (Honours) graduate** from the **University of Jaffna, Sri Lanka**.
-
-I enjoy designing and developing modern, responsive, and user-friendly web applications. My experience includes frontend development, backend API development, database integration, and software testing.
-
-I work with technologies including **Java, Spring Boot, PHP, React.js, Angular, JavaScript, and MySQL**, and I'm continuously expanding my knowledge of software engineering.
-
-- 🎓 **Degree:** BICT (Hons) — University of Jaffna
-- 💼 **Experience:** Former Software Engineer Intern at IDET
-- ☕ **Backend:** Java, Spring Boot, PHP, RESTful APIs
-- 🎨 **Frontend:** React.js, Angular, JavaScript, HTML, CSS
-- 🗄️ **Databases:** MySQL, PostgreSQL, MongoDB
-- 📍 **Location:** Sri Lanka
-- 📧 **Email:** [krherath.dev@gmail.com](mailto:krherath.dev@gmail.com)
-- 🌐 **Portfolio:** [rasanjaliherath.github.io](https://rasanjaliherath.github.io/)
+\</div>
 
 ---
 
-## 🛠️ My Technical Skills
+## 🌸 About Me
+
+\<img align="right" width="220" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+
+Hello! I'm **Rasanjali Herath**, a passionate Full-Stack Web Developer and Bachelor of Information and Communication Technology (Honours) graduate from the **University of Jaffna, Sri Lanka**.
+
+I enjoy transforming ideas into meaningful digital experiences by developing modern, responsive, and user-friendly web applications.
+
+My development experience covers frontend interfaces, backend development, RESTful APIs, database integration, and software testing.
+
+- 🎓 BICT (Hons) Graduate – University of Jaffna
+- 💼 Former Software Engineer Intern – IDET
+- ☕ Java & Spring Boot Development
+- ⚛️ React.js & Angular Development
+- 🐘 PHP & Backend Development
+- 🗄️ Database Design & Management
+- 🚀 Interested in building real-world applications
+- 🌱 Always learning and exploring new technologies
+
+\<br clear="right"/>
+
+---
+
+## ⚡ Technology Stack
 
 ### 💻 Programming Languages
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,php,js,ts,python,c,cpp,cs&theme=dark" alt="Programming Languages"/>
+\<img src="[https://skillicons.dev/icons?i=java,php,js,ts,python,c,cpp,cs&theme=dark](https://skillicons.dev/icons?i=java,php,js,ts,python,c,cpp,cs\&theme=dark)" />
 
-</div>
+\</div>
 
 ### 🎨 Frontend Development
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,angular,nextjs,vue,html,css,bootstrap,tailwind&theme=dark" alt="Frontend Development"/>
+\<img src="[https://skillicons.dev/icons?i=react,angular,nextjs,vue,html,css,bootstrap,tailwind&theme=dark](https://skillicons.dev/icons?i=react,angular,nextjs,vue,html,css,bootstrap,tailwind\&theme=dark)" />
 
-</div>
+\</div>
 
 ### ⚙️ Backend Development
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=spring,java,php,nodejs,express,dotnet&theme=dark" alt="Backend Development"/>
+\<img src="[https://skillicons.dev/icons?i=spring,java,php,nodejs,express,dotnet&theme=dark](https://skillicons.dev/icons?i=spring,java,php,nodejs,express,dotnet\&theme=dark)" />
 
-</div>
+\</div>
 
 ### 🗄️ Databases
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb\&theme=dark)" />
 
-</div>
+\</div>
 
 ### 🔧 Development Tools
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,arduino&theme=dark" alt="Development Tools"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,arduino&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,arduino\&theme=dark)" />
 
-</div>
+\</div>
 
-### 📌 Additional Technical Knowledge
+### 📌 Other Technical Skills
 
-<div align="center">
+\<div align="center">
 
-![REST API](https://img.shields.io/badge/RESTful_APIs-005571?style=flat-square)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square)
-![Responsive Design](https://img.shields.io/badge/Responsive_Web_Design-1572B6?style=flat-square)
-![Software Testing](https://img.shields.io/badge/Software_Testing-4CAF50?style=flat-square)
-![Database Design](https://img.shields.io/badge/Database_Design-4479A1?style=flat-square)
-![Debugging](https://img.shields.io/badge/Debugging-FF9800?style=flat-square)
-![Git](https://img.shields.io/badge/Version_Control-F05032?style=flat-square)
 
-</div>
 
----
 
-## 📊 GitHub Statistics
 
-<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rasanjaliherath&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Statistics"/>
+\
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rasanjaliherath&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages"/>
 
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=rasanjaliherath&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
+\</div>
 
 ---
 
-## 📈 GitHub Contribution Activity
+## 🚀 Featured Development Areas
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rasanjaliherath&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+\<table>
+\<tr>
+\<td align="center" width="50%">
 
-</div>
+### ☕ Java Development
+
+\<img src="[https://skillicons.dev/icons?i=java,spring](https://skillicons.dev/icons?i=java,spring)" />
+
+Spring Boot · REST APIs · Backend Development
+
+\</td>
+\<td align="center" width="50%">
+
+### ⚛️ Frontend Development
+
+\<img src="[https://skillicons.dev/icons?i=react,angular](https://skillicons.dev/icons?i=react,angular)" />
+
+React.js · Angular · Responsive Interfaces
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" width="50%">
+
+### 🐘 PHP Development
+
+\<img src="[https://skillicons.dev/icons?i=php,mysql](https://skillicons.dev/icons?i=php,mysql)" />
+
+PHP · MySQL · Database Integration
+
+\</td>
+\<td align="center" width="50%">
+
+### 🌐 Full-Stack Development
+
+\<img src="[https://skillicons.dev/icons?i=js,html,css](https://skillicons.dev/icons?i=js,html,css)" />
+
+API Integration · Web Applications · Testing
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
 
 ---
 
+## 📊 GitHub Analytics
 
+\<div align="center">
 
-## 💼 Professional Interests
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rasanjaliherath&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rasanjaliherath\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rasanjaliherath&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rasanjaliherath\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img width="65%" src="[https://streak-stats.demolab.com?user=rasanjaliherath&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rasanjaliherath\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rasanjaliherath&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Journey](https://github-readme-activity-graph.vercel.app/graph?username=rasanjaliherath\&bg_color=0d1117\&color=36BCF7\&line=36BCF7\&point=ffffff\&area=true\&hide_border=true\&custom_title=My%20GitHub%20Contribution%20Journey)" width="100%" />
+
+\</div>
+
+---
+
+## 🎯 Professional Interests
 
 ```text
-Software Engineering
-    |
-    +-- Java Development
-    |     +-- Spring Boot
-    |     +-- RESTful APIs
-    |
-    +-- PHP Development
-    |     +-- Backend Web Development
-    |     +-- Database Integration
-    |
-    +-- Frontend Development
-    |     +-- React.js
-    |     +-- Angular
-    |     +-- JavaScript / TypeScript
-    |
-    +-- Full-Stack Development
-          +-- Frontend + Backend
-          +-- Database Management
-          +-- API Integration
-          +-- Software Testing
+                    SOFTWARE ENGINEERING
+                            |
+          +-----------------+-----------------+
+          |                 |                 |
+     BACKEND            FRONTEND          DATABASES
+          |                 |                 |
+     Java              React.js             MySQL
+     Spring Boot       Angular              PostgreSQL
+     PHP               JavaScript           MongoDB
+     REST APIs         TypeScript           Database Design
+          |                 |                 |
+          +-----------------+-----------------+
+                            |
+                     FULL-STACK DEVELOPMENT
+                            |
+                 Building Real-World Applications
 ```
 
 ---
 
-## 🤝 Connect With Me
+## 🌐 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-<a href="mailto:krherath.dev@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
+\<a href="mailto\:krherath.dev\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\<a href="[https://github.com/rasanjaliherath](https://github.com/rasanjaliherath)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://rasanjaliherath.github.io/](https://rasanjaliherath.github.io/)">
+\<img src="[https://img.shields.io/badge/Portfolio-243B55?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-243B55?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+\</a>
+\<a href="[https://medium.com/@rasanjaliherath](https://medium.com/@rasanjaliherath)">
+\<img src="[https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/Medium-000000?style=for-the-badge\&logo=medium\&logoColor=white)" />
+\</a>
 
-<a href="https://github.com/rasanjaliherath">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+\<br/>\<br/>
 
-<a href="https://rasanjaliherath.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
+### 💬 "Turning Ideas Into Meaningful Digital Solutions"
 
-<a href="https://medium.com/@rasanjaliherath">
-<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
-</a>
+**✨ Code. Create. Innovate. Repeat. ✨**
 
-</div>
+Thank you for visiting my GitHub profile! ❤️
 
----
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:243B55,100:141E30&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,50:243B55,100:141E30\&height=120\&section=footer)" width="100%" />
 
-<div align="center">
-
-### 💡 "Turning Ideas Into Meaningful Digital Solutions"
-
-**Thanks for visiting my GitHub profile! ❤️**
-
-⭐ Explore my repositories and feel free to connect.
-
-</div>
+\</div>
