@@ -31,8 +31,6 @@
 
 Hello! I'm **Rasanjali Herath**, a passionate Full-Stack Web Developer and Bachelor of Information and Communication Technology (Honours) graduate from the **University of Jaffna, Sri Lanka**.
 
-I enjoy transforming ideas into meaningful digital experiences by developing modern, responsive, and user-friendly web applications.
-
 My development experience covers frontend interfaces, backend development, RESTful APIs, database integration, and software testing.
 
 - 🎓 BICT (Hons) Graduate – University of Jaffna
